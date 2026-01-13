@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Productivity Manager</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="app">
+  <h1>Productivity Manager</h1>
+
+  <div class="form">
+    <input id="taskName" placeholder="Task title">
+    <input type="date" id="taskDate">
+    <select id="taskPriority">
+      <option>Low</option>
+      <option>Medium</option>
+      <option>High</option>
+    </select>
+    <button onclick="addTask()">Add Task</button>
+  </div>
+
+  <div class="task-board" id="taskBoard"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
